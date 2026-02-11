@@ -1,0 +1,16 @@
+root = true
+
+[*]
+charset = utf-8
+indent_size = 4
+trim_trailing_whitespace = true
+
+[*.{css,html,js,cjs,mjs,ts,json,java,sql,xml}]
+indent_style = tab
+
+[*.{css,html,js,cjs,mjs,ts,java,sql}]
+insert_final_newline = true
+
+[*.{yml,yaml}]
+indent_size = 2
+indent_style = space
